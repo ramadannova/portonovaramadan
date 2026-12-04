@@ -1,0 +1,702 @@
+{
+ "name": "Nova Ramadan",
+ "role": "Sarjana Teknik Mesin · Mechanical Engineering",
+ "photo": "img/foto-nova-v3.png",
+ "summary": "Lulusan Sarjana Teknik Mesin dari Universitas Sriwijaya dengan konsentrasi pada bidang Produksi. Antusias mempelajari hal-hal baru, memiliki perhatian terhadap detail, dan mampu bekerja secara mandiri maupun dalam tim. Disiplin, cepat beradaptasi, serta terampil dalam mengonsep, merancang, dan membuat desain yang menarik serta fungsional. Memiliki minat yang kuat dalam desain manufaktur dan passion yang mendalam di bidang desain grafis. Menguasai berbagai perangkat lunak seperti SolidWorks, AutoCAD, Adobe Photoshop, Adobe Illustrator, dan Microsoft Office.",
+ "contacts": [
+  {
+   "k": "email",
+   "v": "ramadannova1106@gmail.com"
+  },
+  {
+   "k": "link",
+   "v": "linkedin.com/in/nova-ramadan"
+  },
+  {
+   "k": "phone",
+   "v": "0822-4725-6331"
+  }
+ ],
+ "xp": [
+  {
+   "r": "PT Hutan Hijau Mas (KLK Group)",
+   "o": "Management Trainee · Berau, Kalimantan Timur",
+   "w": "Mar – Nov 2026",
+   "b": [
+    "Mengikuti program pelatihan manajemen dan operasional perusahaan serta memperoleh pemahaman mengenai proses kerja di berbagai departemen.",
+    "Mempelajari prinsip kerja dan sistem operasional seluruh stasiun di pabrik kelapa sawit, meliputi sterilizer, thresher, digester dan press, oil room (klarifikasi), kernel plant, water treatment, hingga water tube boiler.",
+    "Melakukan analisis data dan mengidentifikasi peluang perbaikan untuk mendukung produktivitas dan efisiensi operasional.",
+    "Berkontribusi dalam proyek continuous improvement yang bertujuan meningkatkan kinerja operasional pabrik secara keseluruhan."
+   ]
+  },
+  {
+   "r": "PT Akbar Jaya Konsultan",
+   "o": "Magang Data Entry · Sumatera Selatan",
+   "w": "Nov – Des 2025",
+   "b": [
+    "Mengelola seluruh siklus data untuk proyek pengawasan prasarana perkeretaapian, termasuk pengumpulan, pengorganisasian, dan penginputan data.",
+    "Memproses dan memverifikasi lebih dari 400 data administrasi pegawai (absensi, dokumentasi, status pelatihan/cuti) untuk mendukung pemantauan proyek yang akurat."
+   ]
+  },
+  {
+   "r": "Laboratorium Produksi Universitas Sriwijaya",
+   "o": "Asisten Laboratorium · Ogan Ilir, Sumatera Selatan",
+   "w": "Jan 2024 – Okt 2025",
+   "b": [
+    "Membantu pelaksanaan praktikum pemesinan menggunakan mesin bubut dan mesin frais.",
+    "Mengawasi serta membimbing mahasiswa dalam pengoperasian dasar mesin bubut dan frais sesuai dengan prosedur K3.",
+    "Mendukung penyiapan mesin, persiapan alat potong, serta pengecekan kondisi mesin sebelum dan setelah kegiatan praktikum."
+   ]
+  },
+  {
+   "r": "PT Semen Baturaja, Tbk",
+   "o": "Magang Pemeliharaan Mekanik · Baturaja, Sumatera Selatan",
+   "w": "Jul – Agu 2024",
+   "b": [
+    "Membantu teknisi dalam melakukan pemeliharaan preventif pada peralatan industri.",
+    "Melakukan pembersihan dan pelumasan pada komponen mekanik seperti bantalan (bearing) dan gearbox.",
+    "Melakukan inspeksi getaran pada gearbox untuk mendeteksi tanda-tanda awal potensi kerusakan.",
+    "Menganalisis keausan pada grinding table di vertical cement mill menggunakan table profile ruler; hasil analisis menunjukkan tingkat keausan 41,03%, melebihi batas standar 40%, sehingga direkomendasikan penggantian table untuk menjaga kualitas produksi."
+   ]
+  }
+ ],
+ "edu": {
+  "school": "Universitas Sriwijaya",
+  "when": "Agu 2021 – Nov 2025",
+  "deg": "S1 Teknik Mesin · IPK 3,88/4,00",
+  "note": "Mendesain komponen mekanik melalui gambar teknik manual dan 3D di SolidWorks, mengoperasikan mesin bubut dan frais konvensional maupun CNC, serta menyusun skripsi Machine Learning (Random Forest Regression dan Linear Regression) untuk memprediksi kekasaran permukaan face milling baja AISI 1045."
+ },
+ "cert": [
+  {
+   "g": "Dassault Systèmes",
+   "d": "SolidWorks CAD Design Associate (CSWA)"
+  }
+ ],
+ "awards": [
+  {
+   "g": "Shell Eco-marathon Asia-Pacific & Middle East (2024)",
+   "d": "Juara 6 Kategori Prototipe Kendaraan Listrik Baterai"
+  },
+  {
+   "g": "UNSRI Independence Festival (2023)",
+   "d": "Juara 1 Lomba Desain Logo"
+  },
+  {
+   "g": "MetalFest (2023)",
+   "d": "Juara 2 Lomba Poster Nasional"
+  },
+  {
+   "g": "SICHECO (2022)",
+   "d": "Juara 2 Lomba Poster Nasional"
+  },
+  {
+   "g": "Kuliah Merdeka 2.0 (2022)",
+   "d": "Juara 2 Lomba Poster Nasional"
+  },
+  {
+   "g": "Program Mahasiswa Wirausaha (2023)",
+   "d": "Peserta PMW, Universitas Sriwijaya"
+  }
+ ],
+ "sk": [
+  {
+   "t": "Mechanical & Maintenance",
+   "items": [
+    {
+     "n": "Maintenance",
+     "ic": "wrench"
+    },
+    {
+     "n": "Preventive maintenance",
+     "ic": "wrench"
+    },
+    {
+     "n": "Inspeksi getaran",
+     "ic": "wave"
+    },
+    {
+     "n": "Pelumasan bearing & gearbox",
+     "ic": "wrench"
+    },
+    {
+     "n": "Analisis keausan",
+     "ic": "chart"
+    },
+    {
+     "n": "Pemesinan bubut & frais",
+     "ic": "cnc"
+    },
+    {
+     "n": "Fabrikasi & gambar kerja",
+     "ic": "drawing"
+    },
+    {
+     "n": "Operasional pabrik kelapa sawit",
+     "ic": "flame"
+    },
+    {
+     "n": "Boiler & water treatment",
+     "ic": "flame"
+    },
+    {
+     "n": "K3 / safety",
+     "ic": "helmet"
+    },
+    {
+     "n": "Continuous improvement",
+     "ic": "chart"
+    }
+   ]
+  },
+  {
+   "t": "Mechanical Design & 3D Modeling",
+   "items": [
+    {
+     "n": "SolidWorks",
+     "ic": "cube"
+    },
+    {
+     "n": "AutoCAD 3D",
+     "ic": "compass"
+    },
+    {
+     "n": "Gambar teknik",
+     "ic": "drawing"
+    },
+    {
+     "n": "CNC machining",
+     "ic": "cnc"
+    },
+    {
+     "n": "Python · ML",
+     "ic": "chart"
+    },
+    {
+     "n": "AI",
+     "ic": "ai"
+    }
+   ]
+  },
+  {
+   "t": "Graphic Design & Tools",
+   "items": [
+    {
+     "n": "Adobe Photoshop",
+     "ic": "brush"
+    },
+    {
+     "n": "Adobe Illustrator",
+     "ic": "pen"
+    },
+    {
+     "n": "Canva",
+     "ic": "grid"
+    },
+    {
+     "n": "Microsoft Office",
+     "ic": "doc"
+    },
+    {
+     "n": "Google Workspace",
+     "ic": "chat"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "c": "Proyek Akademik",
+   "i": "velg",
+   "img": "img/velg-mobil.png",
+   "t": "Car Wheel",
+   "bg": "Tugas perkuliahan Teknik Mesin untuk melatih pemodelan 3D bentuk yang kompleks dan simetris.",
+   "goal": "Melatih kemampuan pemodelan 3D bentuk yang kompleks dan simetris, serta memastikan Car Wheel aman menahan beban melalui analisis kekuatan (FEA).",
+   "how": [
+    "Membuat sketsa profil Car Wheel lalu membentuk badannya dalam 3D.",
+    "Membuat pola jari-jari yang berulang secara simetris, lalu menambahkan lubang tengah (center bore).",
+    "Menguji kekuatan Car Wheel dengan SolidWorks Simulation (studi statik): material AISI 1035, tumpuan jepit di 4 lubang baut, beban radial 10 kN terdistribusi pada rim."
+   ],
+   "sp": [
+    [
+     "Jenis",
+     "Proyek akademik"
+    ],
+    [
+     "Fokus",
+     "3D modeling & FEA"
+    ],
+    [
+     "Material",
+     "AISI 1035"
+    ],
+    [
+     "Beban",
+     "10 kN radial"
+    ],
+    [
+     "Tegangan maks",
+     "98,18 MPa"
+    ],
+    [
+     "Yield strength",
+     "282,7 MPa"
+    ],
+    [
+     "Faktor keamanan",
+     "≈ 2,9"
+    ],
+    [
+     "Perpindahan maks",
+     "0,274 mm"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/fea-velg-stress.png",
+     "t": "FEA · Tegangan von Mises"
+    },
+    {
+     "src": "img/fea-velg-displacement.png",
+     "t": "FEA · Perpindahan"
+    },
+    {
+     "src": "img/fea-velg-strain.png",
+     "t": "FEA · Regangan"
+    }
+   ]
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "gusset",
+   "img": "img/gusset-v4.png",
+   "t": "Loose Fruit Scraper Gusset",
+   "bg": "Pelat scraper loose fruit di pabrik kelapa sawit perlu diperkuat agar kuat menahan beban kerja sehari-hari.",
+   "goal": "Meningkatkan kekakuan pelat scraper agar tidak mudah berdeformasi, sehingga peralatan lebih andal dan downtime berkurang.",
+   "how": [
+    "Meninjau konstruksi pelat scraper yang terpasang pada poros.",
+    "Mendesain gusset (pelat penguat) segitiga di sepanjang sambungan pelat scraper dan poros, dengan slot agar gusset masuk pas ke pelat.",
+    "Memodelkan desain di SolidWorks dan membuat gambar kerja (mal) sebagai acuan fabrikasi."
+   ],
+   "sp": [
+    [
+     "Lokasi",
+     "Pabrik kelapa sawit, KLK Group"
+    ],
+    [
+     "Komponen",
+     "Pelat scraper loose fruit"
+    ],
+    [
+     "Ukuran gusset",
+     "99 × 60 × 10 mm"
+    ],
+    [
+     "Slot",
+     "10 × 60,28 mm"
+    ],
+    [
+     "Radius alas",
+     "R45 mm"
+    ],
+    [
+     "Jumlah gusset",
+     "6 buah (sesuai model)"
+    ],
+    [
+     "Software",
+     "SolidWorks 2020"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/mal-scraper.png",
+     "t": "Gambar Teknik · Mal Scraper"
+    }
+   ],
+   "thumb": "img/thumb-gusset.png"
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "thresher",
+   "img": "img/roller-thresher-v3.png",
+   "t": "Roller Thresher",
+   "bg": "Thresher adalah stasiun yang melepas brondolan dari tandan setelah perebusan. Roller merupakan salah satu komponen penting di stasiun ini.",
+   "goal": "Mendokumentasikan komponen roller thresher dalam model 3D dan gambar kerja sebagai acuan untuk perawatan, penggantian, maupun fabrikasi komponen.",
+   "how": [
+    "Mempelajari komponen roller pada unit thresher.",
+    "Memodelkan rakitan roller thresher dalam 3D: dudukan, plat lengan, dan dua roller.",
+    "Membuat gambar kerja tiap komponen — dudukan 610 × 500 mm, plat lengan 425 mm (tebal 40 mm), roller Ø420 × 150 mm."
+   ],
+   "sp": [
+    [
+     "Stasiun",
+     "Thresher"
+    ],
+    [
+     "Komponen",
+     "Roller"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/roller-thresher-drawing.png",
+     "t": "Gambar Teknik · Roller Thresher"
+    }
+   ]
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "gate",
+   "img": "img/safety-gate.png",
+   "t": "Safety Gate",
+   "bg": "Area kerja pabrik kelapa sawit Berau POM membutuhkan gerbang masuk yang mengingatkan setiap pekerja untuk bekerja aman sejak melangkah masuk.",
+   "goal": "Meningkatkan kesadaran karyawan terhadap K3 dan mendorong kepatuhan pada prosedur kerja aman sejak memasuki area pabrik.",
+   "how": [
+    "Merancang rangka gerbang dari pipa hollow 2 inci dengan ukuran 245 × 280 × 60 cm dan lebar jalur masuk 125 cm.",
+    "Menyiapkan panel banner K3 di sisi depan: \"Bekerja aman dari gerbang keselamatan\", APD, 5R, dan zero accident.",
+    "Membuat model 3D dan gambar kerja di SolidWorks sebagai acuan fabrikasi (Maret 2026)."
+   ],
+   "sp": [
+    [
+     "Material",
+     "Hollow 2 inci"
+    ],
+    [
+     "Ukuran",
+     "245 × 280 × 60 cm"
+    ],
+    [
+     "Lokasi",
+     "Berau POM, KLK Group"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/safety-gate-drawing.png",
+     "t": "Gambar Teknik · Hollow Safety Gate"
+    }
+   ]
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "cover",
+   "img": "img/cover-takeup.png",
+   "t": "Cover Take-up Bearing Conveyor",
+   "bg": "Take-up bearing mengatur ketegangan belt conveyor. Bagian ini perlu dilindungi dari kotoran dan dari jangkauan pekerja.",
+   "goal": "Melindungi take-up bearing dari kotoran dan material, sekaligus mencegah pekerja bersentuhan langsung dengan bagian yang bergerak.",
+   "how": [
+    "Mengamati posisi dan bentuk housing take-up bearing beserta batang ulir penyetelnya pada conveyor.",
+    "Mendesain cover berbentuk kanal yang menutup housing, dilengkapi dua pegangan agar mudah dilepas saat perawatan.",
+    "Membuat model 3D dan gambar kerja di SolidWorks — ukuran cover 553 × 176 × 52,75 mm."
+   ],
+   "sp": [
+    [
+     "Komponen",
+     "Take-up bearing conveyor"
+    ],
+    [
+     "Fungsi",
+     "Pelindung bearing & keselamatan"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/cover-takeup-drawing.png",
+     "t": "Gambar Teknik · Cover TU B"
+    }
+   ]
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "mold",
+   "img": "img/molding-panel-v2.png",
+   "t": "Concrete Panel Mold",
+   "bg": "Panel beton dicetak di atas alas datar yang dikelilingi dinding molding baja, agar bentuk dan ukurannya seragam di setiap produksi.",
+   "goal": "Menghasilkan panel beton dengan bentuk dan ukuran yang seragam untuk pembuatan pagar beton, sehingga mudah dipasang saat merakit pagar.",
+   "how": [
+    "Merancang alas plate 423 × 110 cm dari pelat 1 cm dengan rangka besi hollow 2 inci.",
+    "Mendesain molding panel 1 dan 2 sebagai dinding cetakan dari pelat 0,5 cm, panjang 300 cm dan tinggi 40 cm.",
+    "Merancang molding samping dari pelat 1 cm dengan rangka UNP 8 × 4,5 × 0,5 cm.",
+    "Membuat model 3D dan 4 lembar gambar kerja di SolidWorks."
+   ],
+   "sp": [
+    [
+     "Produk",
+     "Panel beton"
+    ],
+    [
+     "Alas",
+     "423 × 110 cm, pelat 1 cm"
+    ],
+    [
+     "Dinding",
+     "Pelat 0,5 cm"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/molding-panel-1.png",
+     "t": "Molding Panel 1"
+    },
+    {
+     "src": "img/molding-panel-2.png",
+     "t": "Molding Panel 2"
+    },
+    {
+     "src": "img/alas-plate.png",
+     "t": "Alas Plate"
+    },
+    {
+     "src": "img/molding-samping.png",
+     "t": "Molding Samping"
+    }
+   ]
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "pole",
+   "img": "img/molding-tiang.png",
+   "t": "Concrete Column Mold",
+   "bg": "Tiang beton dicetak dalam molding baja memanjang yang dibagi beberapa jalur, sehingga beberapa tiang bisa dicor sekaligus dengan bentuk dan ukuran yang seragam.",
+   "goal": "Menghasilkan tiang beton dengan bentuk dan ukuran yang seragam, beberapa sekaligus dalam satu kali pengecoran, agar produksi lebih cepat dan efisien.",
+   "how": [
+    "Mendesain molding tiang 1 dan 2 dari pelat 1 cm, panjang 460 cm (badan 400 cm) dan tinggi 20 cm, diperkuat hollow 6 × 4 × 0,12 cm.",
+    "Merancang molding samping tiang dari pelat 1 cm (98 × 20 cm) dengan rangka UNP 8 × 4,5 × 0,5 cm dan hollow 2 inci.",
+    "Membuat model 3D dan 3 lembar gambar kerja di SolidWorks."
+   ],
+   "sp": [
+    [
+     "Produk",
+     "Tiang beton"
+    ],
+    [
+     "Panjang molding",
+     "460 cm"
+    ],
+    [
+     "Material",
+     "Pelat 1 cm, hollow 6 × 4 cm"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/molding-tiang-1.png",
+     "t": "Molding Tiang 1"
+    },
+    {
+     "src": "img/molding-tiang-2.png",
+     "t": "Molding Tiang 2"
+    },
+    {
+     "src": "img/molding-samping-tiang.png",
+     "t": "Molding Samping Tiang"
+    }
+   ]
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "rack",
+   "img": "img/rak-sepatu.png",
+   "t": "Shoe Rack 3-Tier",
+   "bg": "Dibuat untuk memenuhi kebutuhan di sebuah perumahan eksekutif: rak sepatu untuk menyimpan sepatu secara rapi dan hemat tempat, dengan alas berlubang agar sepatu tetap kering dan mudah dibersihkan.",
+   "goal": "Menyediakan tempat penyimpanan sepatu yang rapi, kokoh, dan hemat tempat.",
+   "how": [
+    "Merancang rangka dari besi siku 20 × 20 × 3 mm dengan ukuran 700 × 350 × 530 mm.",
+    "Menyusun 3 tingkat rak berjarak 200 mm, dengan alas dari floor grating.",
+    "Membuat model 3D dan gambar kerja assembly di SolidWorks."
+   ],
+   "sp": [
+    [
+     "Kebutuhan",
+     "Perumahan eksekutif"
+    ],
+    [
+     "Ukuran",
+     "700 × 350 × 530 mm"
+    ],
+    [
+     "Rangka",
+     "Besi siku 20 × 20 × 3 mm"
+    ],
+    [
+     "Alas",
+     "Floor grating"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/rak-sepatu-drawing.png",
+     "t": "Gambar Teknik · Shoe Rack"
+    }
+   ],
+   "thumb": "img/thumb-rak-sepatu.png"
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "rack",
+   "img": "img/rak-dispenser-v2.png",
+   "t": "Water Dispenser Rack",
+   "bg": "Dibuat untuk memenuhi kebutuhan di sebuah perumahan eksekutif: rak dua tingkat untuk menempatkan dispenser air beserta galonnya secara kokoh dan rapi, dengan pagar pengaman di tingkat atas.",
+   "goal": "Menyediakan dudukan yang kokoh dan rapi untuk dispenser beserta galonnya dalam satu rak, dengan pagar pengaman agar dispenser tidak mudah jatuh.",
+   "how": [
+    "Merancang rangka dari profil 20 × 20 mm dengan ukuran luar 400 × 400 × 845 mm.",
+    "Menyusun dua alas dari pelat 5 mm: tingkat atas untuk dispenser dengan pagar pengaman, tingkat bawah untuk galon.",
+    "Membuat model 3D dan gambar kerja di SolidWorks (skala 1:10).",
+    "Menguji kekuatan rak dengan SolidWorks Simulation (studi statik): beban dispenser dan galon pada tingkat atas, tumpuan di keempat kaki."
+   ],
+   "sp": [
+    [
+     "Kebutuhan",
+     "Perumahan eksekutif"
+    ],
+    [
+     "Ukuran",
+     "400 × 400 × 845 mm"
+    ],
+    [
+     "Rangka",
+     "Profil 20 × 20 mm"
+    ],
+    [
+     "Alas",
+     "Pelat 5 mm, 2 tingkat"
+    ],
+    [
+     "Software",
+     "SolidWorks"
+    ],
+    [
+     "Tegangan aksial maks",
+     "0,907 MPa"
+    ],
+    [
+     "Perpindahan maks",
+     "0,0198 mm"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/rak-dispenser-drawing.png",
+     "t": "Gambar Teknik · Water Dispenser Rack"
+    },
+    {
+     "src": "img/fea-dispenser-stress.png",
+     "t": "FEA · Tegangan aksial"
+    },
+    {
+     "src": "img/fea-dispenser-displacement.png",
+     "t": "FEA · Perpindahan"
+    },
+    {
+     "src": "img/fea-dispenser-strain.png",
+     "t": "FEA · Regangan"
+    }
+   ]
+  }
+ ],
+ "gd": [
+  {
+   "img": "img/logo-ika-unsri-pusri.jpg",
+   "t": "Logo IKA UNSRI-PUSRI",
+   "s": "Juara 1 Lomba Desain Logo · UNSRI Independence Festival 2023",
+   "d": "Logo untuk IKA UNSRI-PUSRI, ikatan alumni Universitas Sriwijaya di PT Pupuk Sriwidjaja. Bentuknya menggabungkan tiga makna: simbol manusia (para alumni Unsri yang berkolaborasi membangun PT Pusri), kuncup teratai yang mekar (alumni yang mampu mengembangkan prospek kerja perusahaan), dan simbol cahaya (ilmu pengetahuan yang membuat PT Pusri semakin maju). Warna kuning muda melambangkan kemakmuran dan harapan, sedangkan kuning emas melambangkan keagungan dan kesuksesan. Dilengkapi versi tata letak horizontal dan vertikal serta mockup pada kaos, gantungan, dan mug.",
+   "tools": "",
+   "role": "Desainer logo"
+  },
+  {
+   "img": "img/poster-metalfest.jpg",
+   "t": "Poster GEOHEAT · MetalFest",
+   "s": "Juara 2 Lomba Poster Nasional · MetalFest 2023",
+   "d": "Poster ilmiah tentang GEOHEAT, tungku pengecoran logam berbahan bakar briket batubara yang dilengkapi filtrasi CaO untuk menghasilkan produk cor paduan aluminium. Poster merangkum latar belakang, tujuan, alur kerja alat, mekanisme pengecoran beserta reaksi kimianya, desain tungku dengan 9 komponen, hasil survei terhadap 100 pelaku pengecoran logam di Palembang, dan kesimpulan, dengan render 3D tungku sebagai visual utama.",
+   "tools": "",
+   "role": "Anggota Tim Romusa, Universitas Sriwijaya"
+  },
+  {
+   "img": "img/poster-sicheco.jpg",
+   "t": "Poster VISUAL · SICHECO",
+   "s": "Juara 2 Lomba Poster Nasional · SICHECO 2022",
+   "d": "Poster ilmiah tentang VISUAL, turbin vortex dengan sudu-sudu dari material komposit serat alang-alang (Imperata cylindrica). Poster merangkum latar belakang, solusi, tujuan, alur pembuatan sampel komposit (variasi 10–30% serat), desain turbin vortex beserta komponennya, pengujian spesimen tarik, impak, dan bending (ASTM D3039, D6271, D5942), serta sistem kerja turbin, dengan render 3D turbin dan saluran air sebagai visual utama.",
+   "tools": "",
+   "role": "Peneliti, bersama Putri Ramadhania dan Restu Wijaya Mufti"
+  },
+  {
+   "img": "img/poster-kuliah-merdeka.jpg",
+   "t": "Infografis Pertamina RU III Plaju · Kuliah Merdeka 2.0",
+   "s": "Juara 2 Lomba Poster Nasional · Kuliah Merdeka 2.0 2022",
+   "d": "Infografis berjudul \"Seputar Pertamina RU III Plaju\" yang menjelaskan profil kilang, visi dan misi, serta lima fakta yang jarang diketahui: pengembangan green refinery, Polytam sebagai penyumbang margin tertinggi, inovasi Breezon MC-32 dan Avtur, sejarah kilang yang berumur lebih dari satu abad, dan pengolahan BBM dari minyak kelapa sawit. Informasi yang padat disusun dengan ilustrasi karakter pekerja, ikon kilang, dan pembagian warna per bagian agar mudah dibaca.",
+   "tools": "",
+   "role": "Desainer tunggal"
+  }
+ ],
+ "gal": [
+  {
+   "img": "img/gal-olimpiade.jpg",
+   "label": "Engineering Olympiad Extended"
+  },
+  {
+   "img": "img/gal-specimen.jpg",
+   "label": "SPECIMEN UNSRI 2023"
+  },
+  {
+   "img": "img/gal-eec.jpg",
+   "label": "Engineering Essay Competition"
+  },
+  {
+   "img": "img/gal-bpc.jpg",
+   "label": "BPC ESFORIA"
+  },
+  {
+   "img": "img/gal-pkm.jpg",
+   "label": "Sosialisasi PKM"
+  },
+  {
+   "img": "img/gal-mading.jpg",
+   "label": "Mading Online KST"
+  },
+  {
+   "img": "img/gal-sriwijaya-eco.jpg",
+   "label": "Open Recruitment Sriwijaya Eco"
+  }
+ ],
+ "cta": {
+  "h": "Terima Kasih.",
+  "p": "Terima kasih telah meluangkan waktu melihat portofolio saya. Saya terbuka untuk peluang karier di bidang plant operations, maintenance, produksi, dan mechanical design."
+ },
+ "traits": [
+  {
+   "t": "Diligent",
+   "s": "Consistent & Thorough",
+   "d": "Mengerjakan tugas sampai tuntas dan rapi, dari model 3D dan gambar teknik hingga laporan harian di lapangan."
+  },
+  {
+   "t": "Discipline",
+   "s": "Punctual & Procedure-Oriented",
+   "d": "Terbiasa bekerja sesuai SOP dan aturan K3 di pabrik kelapa sawit maupun pabrik semen."
+  },
+  {
+   "t": "Integrity",
+   "s": "Honest & Accountable",
+   "d": "Menyampaikan data dan hasil pekerjaan apa adanya, termasuk saat menemukan kendala di lapangan."
+  },
+  {
+   "t": "Hard Working",
+   "s": "Persistent & Resilient",
+   "d": "Siap turun langsung ke lapangan, dari stasiun pabrik hingga lintasan Shell Eco-marathon."
+  },
+  {
+   "t": "Adaptive",
+   "s": "Fast Learner & Flexible",
+   "d": "Cepat menyesuaikan diri dengan lingkungan kerja baru, dari laboratorium kampus, pabrik semen, hingga pabrik kelapa sawit di Berau."
+  },
+  {
+   "t": "Teamwork",
+   "s": "Collaborative & Communicative",
+   "d": "Berpengalaman bekerja dalam tim Sriwijaya Eco, tim lomba nasional, dan organisasi kampus."
+  },
+  {
+   "t": "Problem Solving",
+   "s": "Analytical & Solution-Oriented",
+   "d": "Mencari akar masalah lalu merancang solusinya, seperti gusset untuk pelat scraper yang berdeformasi."
+  }
+ ]
+}
