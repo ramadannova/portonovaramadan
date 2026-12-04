@@ -630,6 +630,18 @@
  ],
  "gal": [
   {
+   "img": "img/gal-carbilamp.jpg",
+   "label": "CARBILAMP · Carbon Capture Hybrid Lamp"
+  },
+  {
+   "img": "img/gal-auctors.jpg",
+   "label": "AUCTORS · INVIDE 2023"
+  },
+  {
+   "img": "img/gal-vr-midition.jpg",
+   "label": "Imajinasi Tak Terbatas · MIDITION"
+  },
+  {
    "img": "img/gal-olimpiade.jpg",
    "label": "Engineering Olympiad Extended"
   },
