@@ -26,7 +26,54 @@
     "Mengikuti program pelatihan manajemen dan operasional perusahaan serta memperoleh pemahaman mengenai proses kerja di berbagai departemen.",
     "Mempelajari prinsip kerja dan sistem operasional seluruh stasiun di pabrik kelapa sawit, meliputi sterilizer, thresher, digester dan press, oil room (klarifikasi), kernel plant, water treatment, hingga water tube boiler.",
     "Melakukan analisis data dan mengidentifikasi peluang perbaikan untuk mendukung produktivitas dan efisiensi operasional.",
-    "Berkontribusi dalam proyek continuous improvement yang bertujuan meningkatkan kinerja operasional pabrik secara keseluruhan."
+    "Berkontribusi dalam proyek continuous improvement yang bertujuan meningkatkan kinerja operasional pabrik secara keseluruhan.",
+    "Terlibat dalam pekerjaan instalasi pipa untuk saluran limbah domestik.",
+    "Membuat model 3D kawasan Biogas Plant POME (450 TPD) dengan bantuan AI untuk memvisualisasikan unit dan alur prosesnya."
+   ],
+   "photos": [
+    {
+     "src": "img/klk-panel-sterilizer.jpg",
+     "t": "Mengoperasikan panel kontrol sterilizer",
+     "fit": "cover"
+    },
+    {
+     "src": "img/klk-kernel-plant.jpg",
+     "t": "Pengecekan di stasiun kernel",
+     "fit": "cover"
+    },
+    {
+     "src": "img/klk-ut-thickness.jpg",
+     "t": "Pengukuran ketebalan pelat (UT)",
+     "fit": "cover",
+     "pos": "50% 24%"
+    },
+    {
+     "src": "img/pome-main.jpg",
+     "t": "Model 3D Biogas Plant POME (dibantu AI)",
+     "fit": "cover"
+    },
+    {
+     "src": "img/safety-gate.png",
+     "t": "Safety Gate K3 · Berau POM"
+    },
+    {
+     "src": "img/gusset-v4.png",
+     "t": "Redesign scraper dengan gusset"
+    },
+    {
+     "src": "img/ost-1.png",
+     "t": "Website sounding tangki CPO"
+    }
+   ],
+   "tags": [
+    "Operasional PKS",
+    "Water Tube Boiler",
+    "Water Treatment",
+    "Continuous Improvement",
+    "Safety Gate K3",
+    "Redesign Scraper",
+    "Web Sounding CPO",
+    "Model 3D Biogas POME"
    ]
   },
   {
@@ -590,6 +637,112 @@
     {
      "src": "img/fea-dispenser-strain.png",
      "t": "FEA · Regangan"
+    }
+   ]
+  },
+  {
+   "c": "Mechanical Design",
+   "i": "pipe",
+   "img": "img/thumb-pipa-limbah.png",
+   "thumb": "img/thumb-pipa-limbah.png",
+   "t": "Domestic Wastewater Piping",
+   "bg": "Dikerjakan saat Management Trainee di pabrik kelapa sawit KLK Group. Limbah domestik dari toilet, laboratorium, dan dapur di sebuah gedung perlu dialirkan ke kolam limbah domestik melalui jalur pipa yang tertata.",
+   "goal": "Mengalirkan limbah domestik dari gedung ke kolam limbah domestik dengan jalur pipa yang rapi mengikuti parit, sekaligus menghitung kebutuhan material untuk pemasangan.",
+   "how": [
+    "Memetakan jalur pipa di sekeliling gedung yang mengumpulkan limbah dari toilet, laboratorium, dan dapur (panjang 51,4 m).",
+    "Merancang jalur pipa utama dari gedung ke kolam limbah domestik mengikuti parit (panjang 113,6 m).",
+    "Menghitung kebutuhan pipa dari panjang jalur dibagi panjang satu batang pipa (4 m), serta fitting dan peralatan pendukung.",
+    "Membuat gambar layout instalasi di SolidWorks sebagai acuan pemasangan."
+   ],
+   "sp": [
+    [
+     "Lokasi",
+     "Pabrik kelapa sawit, KLK Group"
+    ],
+    [
+     "Panjang jalur",
+     "51,4 m + 113,6 m"
+    ],
+    [
+     "Kebutuhan pipa",
+     "42 batang @ 4 m"
+    ],
+    [
+     "Fitting",
+     "9 elbow, 3 tee"
+    ],
+    [
+     "Peralatan",
+     "4 pompa Sanyo, 4 flowmeter"
+    ],
+    [
+     "Software",
+     "SolidWorks"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/pipa-limbah-2.png",
+     "t": "Layout Pipa · Gedung (Toilet, Lab, Dapur)"
+    },
+    {
+     "src": "img/pipa-limbah-1.png",
+     "t": "Layout Pipa · Jalur ke Kolam Limbah Domestik"
+    }
+   ]
+  },
+  {
+   "c": "Design with AI",
+   "i": "",
+   "img": "img/pome-main.jpg",
+   "thumb": "img/pome-main.jpg",
+   "t": "POME Biogas Plant 3D Model",
+   "bg": "Model 3D satu kawasan pembangkit biogas dari limbah cair pabrik kelapa sawit (POME), mengacu pada layout Berau Biogas Power Plant di PT Hutan Hijau Mas, KLK Group (kapasitas 450 TPD). Dikerjakan dengan memanfaatkan AI sebagai alat bantu pemodelan.",
+   "goal": "Memvisualisasikan seluruh unit pembangkit biogas POME dan alur prosesnya dalam satu model 3D, sehingga tata letak plant mudah dipahami untuk presentasi, pelatihan, maupun perencanaan.",
+   "how": [
+    "Mengumpulkan foto layout plant dan papan alur proses di lapangan sebagai acuan.",
+    "Memodelkan setiap unit secara terpisah dan detail berdasarkan foto dari berbagai sisi, lalu menggabungkannya menjadi satu kawasan plant.",
+    "Menggunakan AI untuk mempercepat pembuatan geometri, ukuran perkiraan, dan perapian model, kemudian memeriksa serta mengarahkan hasilnya agar sesuai kondisi lapangan.",
+    "Menyusun tampilan render dari beberapa sudut pandang."
+   ],
+   "sp": [
+    [
+     "Acuan",
+     "Berau Biogas Power Plant, KLK Group"
+    ],
+    [
+     "Kapasitas",
+     "450 TPD"
+    ],
+    [
+     "Cakupan",
+     "Seluruh kawasan plant"
+    ],
+    [
+     "Metode",
+     "Pemodelan 3D dibantu AI"
+    ],
+    [
+     "Output",
+     "Model 3D & render 5 sudut"
+    ]
+   ],
+   "draws": [
+    {
+     "src": "img/pome-4.jpg",
+     "t": "Render · Tampak kawasan plant"
+    },
+    {
+     "src": "img/pome-3.jpg",
+     "t": "Render · Gas holder & tangki"
+    },
+    {
+     "src": "img/pome-2.jpg",
+     "t": "Render · Area plant & bangunan pendukung"
+    },
+    {
+     "src": "img/pome-1.jpg",
+     "t": "Render · Jalur pipa & stasiun pompa"
     }
    ]
   }
